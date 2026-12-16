@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#351e18" />
+    <meta name="description" content="Des vases en chocolat façonnés à la main et personnalisés pour offrir." />
+    <title>Maison Cacao — Le chocolat prend forme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="announcement">Un cadeau façonné à la main, livré chez vous · Livraison offerte dès 75 €</div>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Maison Cacao, accueil">
+        <svg class="brand-mark" viewBox="0 0 42 46" role="img" aria-label="Logo Maison Cacao">
+          <path d="M8 16h26l-3 23H11L8 16Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M7 16c3-4 25-4 28 0M15 12c1-5 10-7 13-1M21 5v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M12 23c6 3 12 3 18 0" fill="none" stroke="#c77d43" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark">MAISON <b>CACAO</b><small>CHOCOLAT D'ARTISAN</small></span>
+      </a>
+      <label class="search-box" for="site-search">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg>
+        <input id="site-search" type="search" placeholder="Rechercher une création…" autocomplete="off" />
+      </label>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#boutique">La boutique</a>
+        <a href="#personnaliser">Personnaliser</a>
+        <a href="#histoire">Notre histoire</a>
+      </nav>
+      <button class="cart-button" id="open-cart" aria-label="Ouvrir le panier">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span>Panier</span><b id="cart-count">0</b>
+      </button>
+      <button class="mobile-menu" id="mobile-menu" aria-label="Afficher le menu">☰</button>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> L'ART DU CHOCOLAT À OFFRIR</p>
+          <h1>Le chocolat<br />prend <em>forme.</em></h1>
+          <p class="hero-description">Un vase sculpté dans le chocolat, imaginé pour surprendre, façonné pour être savouré. Une pièce unique qui ne ressemble qu'à vous.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#personnaliser">Créer mon vase <span>↗</span></a>
+            <a class="text-link" href="#boutique">Découvrir les créations <span>→</span></a>
+          </div>
+          <div class="hero-note"><span class="spark">✳</span><span>100 % chocolat véritable<br /><b>Façonné à la main en France</b></span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration d'un vase en chocolat">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="hero-vase">
+            <div class="vase-neck"></div><div class="vase-lip"></div><div class="vase-body"></div><div class="vase-foot"></div>
+            <div class="vase-highlight"></div><div class="vase-rib rib-one"></div><div class="vase-rib rib-two"></div>
+          </div>
+          <div class="hero-stamp"><span>FAIT<br />AVEC</span><b>♡</b><span>PASSION</span></div>
+          <div class="hero-caption">La pièce signature <span>— No. 01</span></div>
+        </div>
+        <div class="hero-bottom"><span>01 — 03</span><span class="scroll-line"></span><span>FAIT POUR ÊTRE OFFERT</span></div>
+      </section>
+
+      <section class="intro-strip" aria-label="Nos engagements">
+        <div><span class="strip-icon">✳</span><span><b>Un savoir-faire artisanal</b><small>Chaque pièce est façonnée à la main</small></span></div>
+        <div><span class="strip-icon">◇</span><span><b>Du chocolat d'exception</b><small>Ingrédients choisis avec soin</small></span></div>
+        <div><span class="strip-icon">♡</span><span><b>Un cadeau inoubliable</b><small>Personnalisé rien que pour vous</small></span></div>
+      </section>
+
+      <section class="customizer-section" id="personnaliser">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> VOTRE IMAGINATION, NOTRE SAVOIR-FAIRE</p>
+          <h2>Composez votre <em>pièce unique.</em></h2>
+          <p>Choisissez chaque détail, puis admirez votre création sous tous les angles.</p>
+        </div>
+        <div class="customizer">
+          <div class="customizer-toolbar">
+            <div class="toolbar-step"><span>01</span><b>La forme</b></div>
+            <label class="select-wrap"><span class="sr-only">Silhouette du vase</span>
+              <select id="shape-select">
+                <option value="reference">Signature — modèle fourni</option>
+                <option value="classic">Évasé classique</option>
+                <option value="twist">Torsadé</option>
+                <option value="faceted">Facetté</option>
+                <option value="cylinder">Cylindrique</option>
+                <option value="organic">Organique</option>
+              </select>
+            </label>
+            <div class="toolbar-divider"></div>
+            <div class="toolbar-step"><span>02</span><b>Le chocolat</b></div>
+            <div class="chocolate-swatches" role="group" aria-label="Type de chocolat">
+              <button class="choc-swatch selected" data-chocolate="dark" aria-label="Chocolat noir" aria-pressed="true"><i class="swatch-dark"></i></button>
+              <button class="choc-swatch" data-chocolate="milk" aria-label="Chocolat au lait" aria-pressed="false"><i class="swatch-milk"></i></button>
+              <button class="choc-swatch" data-chocolate="white" aria-label="Chocolat blanc" aria-pressed="false"><i class="swatch-white"></i></button>
+            </div>
+            <div class="toolbar-divider"></div>
+            <button class="toolbar-expand" id="toggle-options">Plus d'options <span>⌄</span></button>
+            <div class="live-price"><small>Votre création</small><b id="live-price">32 €</b></div>
+          </div>
+          <div class="customizer-extra" id="extra-options">
+            <div class="option-column">
+              <label class="field-label">Bordure supérieure</label>
+              <div class="segmented" id="rim-options"><button class="active" data-rim="smooth">Lisse</button><button data-rim="wavy">Ondulée</button><button data-rim="gold">Dorée</button></div>
+            </div>
+            <div class="option-column finish-column">
+              <label class="field-label">Finition</label>
+              <div class="finish-options">
+                <label><input type="checkbox" value="velvet" checked /> Velours</label>
+                <label><input type="checkbox" value="gloss" /> Brillant</label>
+                <label><input type="checkbox" value="nuts" /> Éclats de noisette</label>
+                <label><input type="checkbox" value="gold" /> Feuille d'or</label>
+                <label><input type="checkbox" value="marble" /> Marbrage bicolore</label>
+              </div>
+            </div>
+            <div class="option-column size-options">
+              <label class="field-label" for="height-range">Hauteur <b><span id="height-value">14</span> cm</b></label>
+              <input id="height-range" type="range" min="8" max="20" value="14" />
+              <label class="field-label width-label" for="width-range">Largeur <b><span id="width-value">11</span> cm</b></label>
+              <input id="width-range" type="range" min="7" max="16" value="11" />
+            </div>
+            <div class="option-column">
+              <label class="field-label" for="motif-select">Motif en relief</label>
+              <select id="motif-select" class="field-select">
+                <option value="none">Sans motif</option><option value="botanical">Botanique</option><option value="geometry">Géométrique</option><option value="sunburst">Rayons solaires</option><option value="confetti">Fête dorée</option>
+              </select>
+              <label class="field-label text-label" for="engraving">Gravure personnalisée</label>
+              <input class="text-input" id="engraving" maxlength="40" placeholder="Ex. Pour toi, avec amour" />
+              <div class="engraving-row">
+                <select id="font-select" aria-label="Police de la gravure"><option value="serif">Élégante</option><option value="script">Manuscrite</option><option value="modern">Moderne</option></select>
+                <select id="engraving-position" aria-label="Emplacement de la gravure"><option value="center">Au centre</option><option value="low">En bas</option><option value="high">En haut</option></select>
+              </div>
+            </div>
+            <div class="option-column upload-column">
+              <label class="field-label">Votre image <span class="optional">optionnel</span></label>
+              <label class="upload-control" for="image-upload"><span>＋</span><b>Importer une image</b><small>Convertie en gravure monochrome</small></label>
+              <input id="image-upload" type="file" accept="image/*" hidden />
+              <button id="clear-image" class="clear-image" hidden>Retirer l'image</button>
+            </div>
+          </div>
+          <div class="viewer">
+            <div class="viewer-label"><span class="live-dot"></span> APERÇU EN DIRECT <i>•</i> 360°</div>
+            <div id="vase-view" aria-label="Aperçu 3D interactif du vase"></div>
+            <div class="viewer-tip"><span>↔</span> Cliquez et faites glisser pour faire tourner</div>
+            <div class="viewer-zoom"><button id="zoom-in" aria-label="Zoom avant">＋</button><button id="zoom-out" aria-label="Zoom arrière">－</button></div>
+            <div class="viewer-size"><span>H</span> <b><span id="viewer-height">14</span> cm</b></div>
+            <div class="model-status" id="model-status">Modèle signature chargé</div>
+          </div>
+          <div class="customizer-footer">
+            <p><span>✦</span> Votre vase est moulé dans du chocolat véritable.</p>
+            <button class="button button-primary" id="generate-vase">Générer mon vase <span>→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop-section" id="boutique">
+        <div class="shop-heading">
+          <div><p class="eyebrow"><span></span> DES CRÉATIONS À OFFRIR</p><h2>Les pièces <em>de la maison.</em></h2></div>
+          <a class="text-link" href="#boutique">Toute la collection <span>→</span></a>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="story-section" id="histoire">
+        <div class="story-visual"><div class="story-ring"></div><div class="story-copy-art"><span>FAÇONNÉ<br />AVEC CŒUR</span><b>MC</b><small>ATELIER FRANÇAIS · DEPUIS 2021</small></div></div>
+        <div class="story-content">
+          <p class="eyebrow"><span></span> PETITE HISTOIRE, GRAND GESTE</p>
+          <h2>La gourmandise<br />a de <em>beaux jours.</em></h2>
+          <p>Tout est parti d'une idée un peu folle : et si le plus beau des vases était aussi le plus délicieux ? Dans notre atelier, chaque pièce naît d'un geste patient, d'un chocolat soigneusement choisi et de l'envie de faire plaisir.</p>
+          <p>Nos vases sont des objets éphémères, pensés pour émerveiller avant d'être partagés. Sans fleur, ils se savourent à la maison — et chaque éclat raconte une histoire.</p>
+          <a class="text-link" href="#histoire">En savoir plus sur notre atelier <span>→</span></a>
+          <div class="story-details"><span><b>01</b> Chocolat de couverture</span><span><b>02</b> Fait main en France</span><span><b>03</b> À savourer sous 3 mois</span></div>
+        </div>
+      </section>
+      <section class="care-strip"><div><span>❋</span><b>Conservation</b><small>Au frais et au sec, entre 16 et 18 °C.</small></div><div><span>⌁</span><b>Livraison soignée</b><small>Emballage protecteur, partout en France.</small></div><div><span>♡</span><b>Une question ?</b><small>Nous sommes là pour vous aider.</small></div></section>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="#accueil"><svg class="brand-mark" viewBox="0 0 42 46"><path d="M8 16h26l-3 23H11L8 16Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 16c3-4 25-4 28 0M15 12c1-5 10-7 13-1M21 5v6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="brand-wordmark">MAISON <b>CACAO</b><small>CHOCOLAT D'ARTISAN</small></span></a><span>Le chocolat prend forme. Et le temps de se savourer.</span><small>© 2025 Maison Cacao · Mentions légales · Contact</small></footer>
+
+    <div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+      <div class="cart-backdrop" id="cart-backdrop"></div>
+      <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="cart-heading"><div><p class="eyebrow"><span></span> VOTRE SÉLECTION</p><h2 id="cart-title">Le panier <em>chocolaté.</em></h2></div><button id="close-cart" aria-label="Fermer le panier">×</button></div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-empty" id="cart-empty"><span>♡</span><b>Votre panier est encore vide.</b><small>Il ne manque plus qu'une création à offrir.</small><button class="button button-outline" id="continue-shopping">Découvrir la collection</button></div>
+        <div class="cart-bottom" id="cart-bottom"><div class="cart-total"><span>Sous-total</span><b id="cart-total">0 €</b></div><small>Livraison calculée à l'étape suivante.</small><button class="button button-primary checkout-button" id="checkout-button">Passer au paiement sécurisé <span>→</span></button><button class="text-link cart-continue" id="cart-continue">Continuer mes achats</button></div>
+      </aside>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
